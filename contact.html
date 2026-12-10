@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Tyler Jacob Raeside Portfolio</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="contact.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -31,6 +32,53 @@
         <li>Phone: <a href="tel:+16035830902">(603) 583-0902</a></li>
         <li>Location: Hampton, New Hampshire</li>
       </ul>
+    </section>
+    <section>
+      <h2>Contact Form</h2>
+      <p>All fields are required. This is a course demonstration using the zyBooks form viewer. Use sample information and a unique demonstration password, not an existing account password.</p>
+      <form id="contact-form" action="https://wp.zybooks.com/form-viewer.php" method="post">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="full-name">Full name</label>
+            <input type="text" id="full-name" name="fullName" required minlength="5" maxlength="50" autocomplete="name" aria-describedby="full-name-error">
+            <p class="field-error" id="full-name-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" required autocomplete="email" pattern="[^@\s]+@([sS][tT][uU][dD][eE][nN][tT][sS]\.)?[cC][cC][sS][nN][hH]\.[eE][dD][uU]|[^@\s]+@[gG][mM][aA][iI][lL]\.[cC][oO][mM]" aria-describedby="email-help email-error">
+            <p class="field-help" id="email-help">Use students.ccsnh.edu, ccsnh.edu, or gmail.com.</p>
+            <p class="field-error" id="email-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="phone">Telephone number</label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" pattern="\([0-9]{3}\) [0-9]{3}-[0-9]{4}" placeholder="(603) 123-4567" aria-describedby="phone-help phone-error">
+            <p class="field-help" id="phone-help">Format: (603) 123-4567</p>
+            <p class="field-error" id="phone-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="birthday">Birthday</label>
+            <input type="date" id="birthday" name="birthday" required autocomplete="bday" aria-describedby="birthday-error">
+            <p class="field-error" id="birthday-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="password">Create a password</label>
+            <input type="password" id="password" name="password" required autocomplete="new-password" aria-describedby="password-error">
+            <p class="field-error" id="password-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="confirm-password">Confirm password</label>
+            <input type="password" id="confirm-password" name="confirmPassword" required autocomplete="new-password" aria-describedby="confirm-password-error">
+            <p class="field-error" id="confirm-password-error"></p>
+          </div>
+          <div class="form-field full-width">
+            <label for="message">Comment or question</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+            <p class="field-error" id="message-error"></p>
+          </div>
+        </div>
+        <p id="form-status" class="field-error" role="alert"></p>
+        <button type="submit">Submit form</button>
+      </form>
     </section>
     <section>
       <h2>Professional Interests</h2>

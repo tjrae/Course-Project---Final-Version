@@ -7,20 +7,22 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header>
+    <p class="eyebrow">Computer Technologies &bull; New Hampshire</p>
     <h1>Resume | Tyler Jacob Raeside Portfolio</h1>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="resume.html">Resume</a></li>
+        <li><a href="resume.html" aria-current="page">Resume</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section>
+  <main id="main-content">
+    <section class="intro">
       <h2>Tyler Jacob Raeside</h2>
       <p>Customer Service Representative | Conflict Resolution, POS Systems, Team Collaboration</p>
       <p><a href="mailto:tjrae2006@gmail.com">tjrae2006@gmail.com</a> |
@@ -37,6 +39,7 @@
 
     <section>
       <h2>Education</h2>
+      <div class="table-scroll">
       <table>
         <caption>Education History</caption>
         <thead>
@@ -52,7 +55,7 @@
             <th scope="row">Great Bay Community College</th>
             <td>Associate of Science, Computer Technologies</td>
             <td>Portsmouth, NH</td>
-            <td>Aug 2024 – May 2026 (Expected)</td>
+            <td>Aug 2024 – May 2026 (original expected date)</td>
           </tr>
           <tr>
             <th scope="row">Winnacunnet High School</th>
@@ -62,6 +65,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
     </section>
 
     <section>
@@ -122,7 +126,7 @@
     </section>
     <section>
       <h2>Additional Information</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae est sed sapien cursus euismod.</p>
+      <p>Technical coursework includes HTML, CSS, JavaScript, Linux command-line basics, and virtualization. My customer service experience complements these skills by helping me explain problems clearly and work effectively with others.</p>
     </section>
   </main>
 

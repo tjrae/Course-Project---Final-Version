@@ -191,3 +191,29 @@ footer {
   top: 10px;
 }
 
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  header, section {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  nav li {
+    flex: 1 1 40%;
+  }
+
+  nav a {
+    text-align: center;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

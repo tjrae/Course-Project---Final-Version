@@ -20,4 +20,14 @@ CSS: https://jigsaw.w3.org/css-validator/
 
 The contact form uses HTML5 constraints and JavaScript inline validation, then submits valid entries by POST to the zyBooks form viewer. This is a classroom demonstration, not a real account system; use sample data and a unique demonstration password.
 
-All four HTML pages and styles.css passed W3C validation with zero errors and warnings. JavaScript validation was tested with simulated form inputs.
+The original final version passed W3C HTML and CSS validation with zero errors and warnings. Recheck the validators after making changes.
+
+## Manual checks after editing
+
+1. Open `index.html` and follow all four navigation links. Check that the active page is highlighted.
+2. Resize the browser to a narrow phone-sized window. Check the cards, form and education table.
+3. Open the resume and use the browser's print preview to check the printed layout.
+4. Open the contact form and submit it empty. Check that the first invalid field receives focus and an error appears.
+5. Correct a field, make it invalid again, and check that the error returns. Test a mismatched password confirmation as well.
+6. Use only sample information to test the form viewer; it is not a real contact inbox.
+

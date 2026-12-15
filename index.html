@@ -7,11 +7,13 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header>
+    <p class="eyebrow">Computer Technologies &bull; New Hampshire</p>
     <h1>Home | Tyler Jacob Raeside Portfolio</h1>
     <nav aria-label="Main navigation">
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="resume.html">Resume</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -19,8 +21,9 @@
     </nav>
   </header>
 
-  <main>
-    <section>
+  <main id="main-content">
+    <section class="intro">
+      <p class="eyebrow">Student &bull; Customer service professional</p>
       <h2>About Me</h2>
       <p>My name is Tyler Jacob Raeside. I am a Computer Technologies student at Great Bay Community College in Portsmouth, New Hampshire. I also work part-time in customer service at Target.</p>
       <p>I have more than four years of customer service experience, including work at Target, Pinz Entertainment, Hannaford, and Market Basket. I enjoy helping people, solving problems, and working as part of a team.</p>
@@ -42,11 +45,15 @@
     </section>
     <section>
       <h2>Explore My Website</h2>
-      <p>Visit my <a href="resume.html">resume</a> to learn about my experience, my <a href="projects.html">projects page</a> to see my coursework and activities, or my <a href="contact.html">contact page</a> to reach me.</p>
+      <div class="card-grid">
+        <article><h3><a href="resume.html">Resume</a></h3><p>Education, employment history, and professional skills.</p></article>
+        <article><h3><a href="projects.html">Projects</a></h3><p>Web development exercises and hands-on technology labs.</p></article>
+        <article><h3><a href="contact.html">Contact</a></h3><p>Ways to get in touch and learn more about my interests.</p></article>
+      </div>
     </section>
     <section>
       <h2>More About This Portfolio</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae lectus at urna luctus volutpat.</p>
+      <p>This portfolio brings together my technology coursework, customer service experience, and personal interests. I am building practical skills in web development, Linux, and troubleshooting as I explore a career in technology.</p>
     </section>
   </main>
 

@@ -301,3 +301,41 @@ button:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* Keep printed pages readable without navigation or decorative backgrounds. */
+@media print {
+  body {
+    padding: 0;
+    background-color: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  header, section, section.intro, article {
+    background-color: #fff;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+  }
+
+  nav, .skip-link {
+    display: none;
+  }
+
+  h1, h2, h3, a, .eyebrow {
+    color: #000;
+  }
+
+  h2, h3 {
+    break-after: avoid;
+  }
+
+  .table-scroll {
+    overflow: visible;
+  }
+
+  thead th {
+    background-color: #fff;
+    color: #000;
+  }
+}

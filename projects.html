@@ -7,22 +7,25 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header>
+    <p class="eyebrow">Computer Technologies &bull; New Hampshire</p>
     <h1>Projects | Tyler Jacob Raeside Portfolio</h1>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="resume.html">Resume</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section>
+  <main id="main-content">
+    <section class="intro">
       <h2>Technology and Class Projects</h2>
       <p>These projects show what I have been working on while studying Computer Technologies and web development.</p>
+      <div class="card-grid">
       <article>
         <h3>Personal Portfolio Website</h3>
         <p>Created a four-page HTML website with Home, Resume, Projects, and Contact pages, navigation links, and semantic HTML structure for my web development course.</p>
@@ -35,6 +38,11 @@
         <h3>Linux Virtual Machine Lab</h3>
         <p>Installed and explored Ubuntu in VirtualBox, practiced Linux terminal commands, and worked with user accounts and directories.</p>
       </article>
+      <article>
+        <h3>JavaScript Exercises</h3>
+        <p>Practiced arrays, functions, DOM updates, timers, JSON, and form validation through zyBooks exercises.</p>
+      </article>
+      </div>
     </section>
     <section>
       <h2>Activities and Accomplishments</h2>
@@ -50,7 +58,7 @@
     </section>
     <section>
       <h2>Future Projects</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Praesent eu risus vel justo ultrices viverra.</p>
+      <p>My next goals are to build more interactive websites using JavaScript, strengthen my Linux skills, and practice networking and troubleshooting through hands-on labs.</p>
     </section>
   </main>
 

@@ -7,6 +7,12 @@ const fields = Array.from(form.querySelectorAll("input, textarea"));
 form.noValidate = true;
 let submitted = false;
 
+// Use the local calendar date rather than UTC for the birthday limit.
+const today = new Date();
+const birthday = document.getElementById("birthday");
+const todayParts = [today.getFullYear(), today.getMonth() + 1, today.getDate()];
+birthday.max = todayParts.map(part => String(part).padStart(2, "0")).join("-");
+
 function getError(field) {
   const value = field.value;
   if (!value.trim()) {
@@ -28,6 +34,11 @@ function getError(field) {
     case "phone":
       if (!/^\([0-9]{3}\) [0-9]{3}-[0-9]{4}$/.test(value)) {
         return "Use the phone format (603) 123-4567.";
+      }
+      break;
+    case "birthday":
+      if (value > birthday.max) {
+        return "Enter a birthday that is not in the future.";
       }
       break;
     case "confirm-password":

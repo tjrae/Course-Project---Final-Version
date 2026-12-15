@@ -5,6 +5,7 @@ const fields = Array.from(form.querySelectorAll("input, textarea"));
 
 // Keep native HTML5 validation available if JavaScript is disabled.
 form.noValidate = true;
+let submitted = false;
 
 function getError(field) {
   const value = field.value;
@@ -54,6 +55,7 @@ function showError(field) {
 }
 
 form.addEventListener("submit", function(event) {
+  submitted = true;
   const invalidFields = fields.filter(field => !showError(field));
   if (invalidFields.length > 0) {
     event.preventDefault();
@@ -66,15 +68,17 @@ form.addEventListener("submit", function(event) {
 
 fields.forEach(function(field) {
   field.addEventListener("input", function() {
-    if (field.hasAttribute("aria-invalid")) {
+    if (submitted || field.hasAttribute("aria-invalid")) {
       showError(field);
     }
     const confirmation = document.getElementById("confirm-password");
     if (field.id === "password" && confirmation.value) {
       showError(confirmation);
     }
-    if (!fields.some(item => item.hasAttribute("aria-invalid"))) {
-      statusMessage.textContent = "";
+    if (submitted) {
+      statusMessage.textContent = fields.some(item => item.hasAttribute("aria-invalid"))
+        ? "Please correct the highlighted fields before submitting."
+        : "";
     }
   });
 });

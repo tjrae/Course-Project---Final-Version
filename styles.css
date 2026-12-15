@@ -10,6 +10,7 @@ body {
   color: #303030;
   font-family: Arial, sans-serif;
   line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 
 a {
@@ -21,7 +22,7 @@ a:hover {
   color: #a74318;
 }
 
-a:focus-visible {
+a:focus-visible, .table-scroll:focus-visible {
   outline: 3px solid #9a4214;
   outline-offset: 4px;
 }
@@ -181,6 +182,7 @@ footer {
 
 .skip-link {
   position: absolute;
+  z-index: 10;
   top: -100px;
   left: 25px;
   padding: 10px;
@@ -241,6 +243,7 @@ label {
 input, textarea {
   width: 100%;
   padding: 10px 12px;
+  min-width: 0;
   border: 1px solid #8c8c8c;
   border-radius: 6px;
   background-color: #fff;
